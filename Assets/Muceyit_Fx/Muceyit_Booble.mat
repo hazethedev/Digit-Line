@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Muceyit_Booble
+  m_Shader: {fileID: -6465566751694194690, guid: 2d832f9b985f36f45ad463fe53ef1625, type: 3}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - Vector1_0374be7c3b384ffabe36f0536f821e4a: 6.44
+    - Vector1_22163e7539e6416599fb274c8a695377: 0.538
+    - Vector1_7af47536833348a4b1915b37f30d414d: 4.13
+    - Vector1_7b14f0ea2626472f816feb31fb14dfdd: 17.08
+    - Vector1_8a7d7f3d98e54e09aff7b4d0528cfec7: 7.34
+    - Vector1_9e08133c154f4037b67875a0fa7d4707: 1.85
+    - Vector1_af66c439bcfc400fae37652a956354bf: 7.77
+    - Vector1_cca78605b28d4341a07bdee49bf95995: 11.4
+    - Vector1_eaf6c12a0af94e4f98892b57567ba54d: 1
+    m_Colors:
+    - Color_d0816d0d34b1453fa30229c43d35d184: {r: 0, g: 0.6054914, b: 1, a: 0}
+    - Color_f8457fb349ca488bac35f30b12339f21: {r: 0, g: 0.569185, b: 1, a: 0}
+  m_BuildTextureStacks: []

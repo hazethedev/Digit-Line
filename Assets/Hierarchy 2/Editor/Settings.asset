@@ -1,0 +1,188 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b7bbe92ee6f2f74ab6bb3656648fd63, type: 3}
+  m_Name: Settings
+  m_EditorClassIdentifier: 
+  personalTheme:
+    colorRowEven: {r: 0.7607844, g: 0.7607844, b: 0.7607844, a: 1}
+    colorRowOdd: {r: 0.7830189, g: 0.7830189, b: 0.7830189, a: 1}
+    colorGrid: {r: 0, g: 0, b: 0, a: 0.16078432}
+    colorTreeView: {r: 0.47843137, g: 0.47843137, b: 0.47843137, a: 1}
+    colorLockIcon: {r: 0.31764707, g: 0.31764707, b: 0.31764707, a: 1}
+    tagColor: {r: 0, g: 0, b: 0, a: 1}
+    layerColor: {r: 0, g: 0, b: 0, a: 1}
+    comSelBGColor: {r: 0.9198113, g: 0.9645067, b: 1, a: 1}
+    selectionColor: {r: 0, g: 0.54901963, b: 1, a: 0.5019608}
+    colorHeaderTitle: {r: 0.078431375, g: 0.078431375, b: 0.078431375, a: 1}
+    colorHeaderBackground: {r: 0.9098039, g: 0.9098039, b: 0.9098039, a: 1}
+  professionalTheme:
+    colorRowEven: {r: 0.21176471, g: 0.21176471, b: 0.21176471, a: 1}
+    colorRowOdd: {r: 0.21176472, g: 0.21176472, b: 0.21176472, a: 1}
+    colorGrid: {r: 0.16740833, g: 0.3584906, b: 0.3584906, a: 1}
+    colorTreeView: {r: 1, g: 1, b: 1, a: 1}
+    colorLockIcon: {r: 0.69803923, g: 0.69803923, b: 0.69803923, a: 1}
+    tagColor: {r: 0, g: 1, b: 1, a: 1}
+    layerColor: {r: 1, g: 1, b: 0, a: 1}
+    comSelBGColor: {r: 1, g: 0.16078432, b: 0.16078432, a: 0.5529412}
+    selectionColor: {r: 0.17254902, g: 0.3647059, b: 0.5294118, a: 1}
+    colorHeaderTitle: {r: 1, g: 1, b: 1, a: 1}
+    colorHeaderBackground: {r: 0.37555298, g: 0.14440194, b: 0.5566038, a: 1}
+  playmodeTheme:
+    colorRowEven: {r: 0.16941176, g: 0.16941176, b: 0.16941176, a: 1}
+    colorRowOdd: {r: 0.16941178, g: 0.16941178, b: 0.16941178, a: 1}
+    colorGrid: {r: 0.13392667, g: 0.2867925, b: 0.2867925, a: 1}
+    colorTreeView: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+    colorLockIcon: {r: 0.5584314, g: 0.5584314, b: 0.5584314, a: 1}
+    tagColor: {r: 0, g: 0.8, b: 0.8, a: 1}
+    layerColor: {r: 0.8, g: 0.8, b: 0, a: 1}
+    comSelBGColor: {r: 0.8, g: 0.12862746, b: 0.12862746, a: 0.5529412}
+    selectionColor: {r: 0.13803922, g: 0.2917647, b: 0.42352945, a: 1}
+    colorHeaderTitle: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+    colorHeaderBackground: {r: 0.3004424, g: 0.11552155, b: 0.44528303, a: 1}
+  activeHierarchy: 1
+  displayCustomObjectIcon: 1
+  displayTreeView: 1
+  displayRowBackground: 1
+  displayGrid: 0
+  displayStaticButton: 1
+  offSetIconAfterName: 8
+  displayComponents: 1
+  componentAlignment: 1
+  componentDisplayMode: 0
+  components:
+  - 
+  componentLimited: 0
+  componentSize: 12
+  componentSpacing: 1
+  displayTag: 1
+  tagAlignment: 0
+  displayLayer: 1
+  layerAlignment: 0
+  applyStaticTargetAndChild: 1
+  applyTagTargetAndChild: 0
+  applyLayerTargetAndChild: 1
+  separatorStartWith: '>'
+  separatorDefaultTag: Untagged
+  useInstantBackground: 1
+  instantBackgroundColors:
+  - active: 1
+    useStartWith: 1
+    useTag: 0
+    useLayer: 0
+    startWith: _gm
+    tag: 
+    layer:
+      serializedVersion: 2
+      m_Bits: 0
+    color: {r: 0, g: 0.3838329, b: 0.7830189, a: 1}
+  - active: 1
+    useStartWith: 1
+    useTag: 0
+    useLayer: 0
+    startWith: .gray
+    tag: 
+    layer:
+      serializedVersion: 2
+      m_Bits: 0
+    color: {r: 0.7075472, g: 0.7075472, b: 0.7075472, a: 1}
+  - active: 1
+    useStartWith: 1
+    useTag: 0
+    useLayer: 0
+    startWith: .black
+    tag: 
+    layer:
+      serializedVersion: 2
+      m_Bits: 0
+    color: {r: 0, g: 0, b: 0, a: 1}
+  - active: 1
+    useStartWith: 1
+    useTag: 0
+    useLayer: 0
+    startWith: _player
+    tag: 
+    layer:
+      serializedVersion: 2
+      m_Bits: 64
+    color: {r: 0, g: 0.52242804, b: 1, a: 1}
+  - active: 1
+    useStartWith: 1
+    useTag: 0
+    useLayer: 0
+    startWith: .yellow
+    tag: 
+    layer:
+      serializedVersion: 2
+      m_Bits: 0
+    color: {r: 1, g: 1, b: 0, a: 1}
+  - active: 1
+    useStartWith: 1
+    useTag: 0
+    useLayer: 0
+    startWith: .white
+    tag: 
+    layer:
+      serializedVersion: 2
+      m_Bits: 0
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - active: 1
+    useStartWith: 1
+    useTag: 0
+    useLayer: 0
+    startWith: .blue
+    tag: 
+    layer:
+      serializedVersion: 2
+      m_Bits: 0
+    color: {r: 0, g: 0, b: 1, a: 1}
+  - active: 1
+    useStartWith: 1
+    useTag: 0
+    useLayer: 0
+    startWith: .green
+    tag: 
+    layer:
+      serializedVersion: 2
+      m_Bits: 0
+    color: {r: 0, g: 1, b: 0, a: 1}
+  - active: 1
+    useStartWith: 1
+    useTag: 0
+    useLayer: 0
+    startWith: .red
+    tag: 
+    layer:
+      serializedVersion: 2
+      m_Bits: 0
+    color: {r: 1, g: 0, b: 0, a: 1}
+  - active: 1
+    useStartWith: 1
+    useTag: 0
+    useLayer: 0
+    startWith: .pink
+    tag: 
+    layer:
+      serializedVersion: 2
+      m_Bits: 0
+    color: {r: 1, g: 0, b: 1, a: 1}
+  - active: 1
+    useStartWith: 1
+    useTag: 0
+    useLayer: 0
+    startWith: .orange
+    tag: 
+    layer:
+      serializedVersion: 2
+      m_Bits: 0
+    color: {r: 1, g: 0.49019608, b: 0, a: 1}
+  onlyDisplayWhileMouseEnter: 1
+  contentDisplay: 1

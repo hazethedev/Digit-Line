@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6defe1d0a7fb8b441bc2f2a1cc06cd72, type: 3}
+  m_Name: Range
+  m_EditorClassIdentifier: 
+  <ActiveUISprite>k__BackingField: {fileID: 21300000, guid: b478ca5f406982f4b8af3d2e63be61fb, type: 3}
+  <DeactiveUISprite>k__BackingField: {fileID: 21300000, guid: 40becda125433a340844f34995a41332, type: 3}
+  <DisplayName>k__BackingField: Range
+  <Description>k__BackingField: Fire Range Increase
+  <Type>k__BackingField: 2
+  <MaxLevel>k__BackingField: 10
+  m_BaseUpgradePrice: 100
+  m_BaseValue: 7.5
+  <ValueType>k__BackingField: 1
+  m_LevelUpgradePriceList: []
+  Curve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 1
+      value: 5
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 10
+      value: 15
+      inSlope: 2
+      outSlope: 2
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4

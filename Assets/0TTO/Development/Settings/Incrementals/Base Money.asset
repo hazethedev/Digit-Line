@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6defe1d0a7fb8b441bc2f2a1cc06cd72, type: 3}
+  m_Name: Base Money
+  m_EditorClassIdentifier: 
+  <ActiveUISprite>k__BackingField: {fileID: 21300000, guid: d02d8aaa6c80ad94cb4b8d3d3b02d577, type: 3}
+  <DeactiveUISprite>k__BackingField: {fileID: 21300000, guid: de270198d7d1d904aab2aa3a6e870885, type: 3}
+  <DisplayName>k__BackingField: Base Money
+  <Description>k__BackingField: Base Money Increase
+  <Type>k__BackingField: 0
+  <MaxLevel>k__BackingField: 10
+  m_BaseUpgradePrice: 100
+  m_BaseValue: 100
+  <ValueType>k__BackingField: 0
+  m_LevelUpgradePriceList: []
+  Curve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0.06976318
+      outSlope: 5
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 2
+      value: 5
+      inSlope: 5
+      outSlope: 5
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 3
+      value: 10
+      inSlope: 5
+      outSlope: 5
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 4
+      value: 15
+      inSlope: 5
+      outSlope: 5
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 5
+      value: 20
+      inSlope: 5
+      outSlope: 5
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 6
+      value: 25
+      inSlope: 5
+      outSlope: 5
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 7
+      value: 30
+      inSlope: 5
+      outSlope: 5
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 8
+      value: 35
+      inSlope: 5
+      outSlope: 5.054348
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 100
+      value: 500
+      inSlope: 5.054348
+      outSlope: 5.054348
+      tangentMode: 34
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4

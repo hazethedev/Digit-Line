@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2860674235790524128
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2860674235790524127}
+  - component: {fileID: 2860674235790524126}
+  m_Layer: 0
+  m_Name: DigitModelManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2860674235790524127
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2860674235790524128}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2860674235790524126
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2860674235790524128}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15d0cd6cdc89a3c4a833b11f5b2f0811, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_CountPerDigitModel: 100
+  m_AllyMaterial: {fileID: 2100000, guid: 6c4b507d0b0dc4b4abbef67eeaa787b0, type: 2}
+  m_EnemyMaterial: {fileID: 2100000, guid: 0cbe9070d6513334f978e25935c802b3, type: 2}
+  <DigitModels>k__BackingField:
+  - Value: 0
+    DigitPrefab: {fileID: 1705434144655829009, guid: 3f95ee68d48f9bb4c96f69955fbd8821, type: 3}
+  - Value: 1
+    DigitPrefab: {fileID: 3555579604491147488, guid: aa12cad654679884781d52c2efe27a4e, type: 3}
+  - Value: 2
+    DigitPrefab: {fileID: 5656316546190338137, guid: 1621021a21d50f14194f7c8471961c86, type: 3}
+  - Value: 3
+    DigitPrefab: {fileID: 5971830604400871732, guid: 734fdb2bb404e234c9d4921e465a8acb, type: 3}
+  - Value: 4
+    DigitPrefab: {fileID: 4646313345206493197, guid: 3fdf430e426709e4a88d3f720f0489e7, type: 3}
+  - Value: 5
+    DigitPrefab: {fileID: 7030520428351860157, guid: f1fb5e837f3b9ae48a6678a1478a47e4, type: 3}
+  - Value: 6
+    DigitPrefab: {fileID: 1392650367113871552, guid: 4b62b5e4138cf7545aa5cfe6b0283a81, type: 3}
+  - Value: 7
+    DigitPrefab: {fileID: 4995423677740731560, guid: c270bacd941b2384792d5ae3f0d51745, type: 3}
+  - Value: 8
+    DigitPrefab: {fileID: 8379710504109293893, guid: 9f77fc97f066000418835340be118989, type: 3}
+  - Value: 9
+    DigitPrefab: {fileID: 2732619020788190592, guid: e5898492b876a1e4195e84fd34f8dd00, type: 3}
